@@ -8,10 +8,12 @@ description: |
   pdfcpu is a PDF processor for the command line. It validates and optimizes
   PDF files, merges and splits them, rotates, resizes and rearranges pages,
   adds stamps and watermarks, encrypts and decrypts, fills forms, extracts
-  images, fonts and content, manages attachments, bookmarks and keywords,
-  and validates digital signatures.
+  images, fonts and content, manages attachments, bookmarks and keywords, and
+  validates digital signatures.
 
-  **Examples**
+  **Getting started**
+
+  Check, shrink, merge, split, encrypt or mark a file:
 
      pdfcpu validate report.pdf
      pdfcpu optimize report.pdf smaller.pdf
@@ -20,15 +22,14 @@ description: |
      pdfcpu encrypt --upw user --opw owner report.pdf locked.pdf
      pdfcpu watermark add "DRAFT" "diag:1, op:.25" report.pdf draft.pdf
 
-  **File access**
-
-  pdfcpu can process files in your home directory. To also use USB drives
-  and other removable media (/media, /mnt), run:
-
-     sudo snap connect pdfcpu:removable-media
+  **Settings**
 
   The configuration, installed fonts and trusted certificates are stored in
   ~/snap/pdfcpu/current/.config/pdfcpu.
+
+  **Access**
+
+  pdfcpu can process files in your home directory.
 license: Apache-2.0
 grade: stable
 confinement: strict
